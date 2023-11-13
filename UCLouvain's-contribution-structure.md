@@ -2,12 +2,12 @@
 
 Our goal is to prevent any modification on the core of the main DSpace-CRIS application. We want to keep track of our changes while staying synchronized whit the main [_"dspace-cris-7"_](https://github.com/4Science/DSpace) branch from which we forked this project.
 
-That being said, **we decided to store all our additional files in a separated folder called _"dspace-uclouvain"_**. It will store new class definitions, configurations files and everything UCLouvain needs on top of the current DSpace application. 
+That being said, **we decided to store all our additional files in a separated folder called _"dspace-uclouvain"_**. It will store new class definitions, configuration files and everything UCLouvain needs on top of the current DSpace application. 
 In order for that to work, we needed to modify the maven configuration of the DSpace project.
 
 ## **_Maven_** & **_'pom.xml'_** structure
 
-DSpace-CRIS project uses a very specific folder structure. In fact, it is subdivided in many modules that are being imported when compiling the app for development or production purpose. Building processes are managed by **_"pom.xml"_** configuration files. There is one main _"pom.xml"_ for the global configuration and then one per module. 
+DSpace-CRIS uses a very specific folder structure. In fact, it is subdivided in many modules that are being imported when compiling the app for development or production purpose. Building steps are managed by **_"pom.xml"_** configuration files. There is one main _"pom.xml"_ for the global configuration and then one per module. 
 
 > #### Here is a tree representation of a DSpace project and his config files: 
 >```
@@ -74,7 +74,7 @@ Our will was to add a new "module_folder" to add code for our customizations mad
 ### 4 steps to add a new module:
 
 1. #### Create your module 
-    To create a new module with maven we can type in the following command: **_"maven mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DgroupId={groupId} -DartifactId={artifactId}"_** where **{groupID}** and **{artifactId}** sould be set to fit your module.
+    To create a new module with maven, we can type in the following command: **_"maven mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DgroupId={groupId} -DartifactId={artifactId}"_**, where **{groupID}** and **{artifactId}** sould be set to fit your module specs.
     > Once your module is created don't forget to add the required dependencies.
 
 2. #### Add it to the global "pom.xml" configuration file 
