@@ -2,8 +2,6 @@
 
 Here you'll find some informations about the additions made to DSpace 7 by the Uclouvain:
 
-### A. [UCLouvain's contribution structure](https://github.com/bibsys/DSpace/wiki/UCLouvain's-contribution-structure)
-
-### B. [Authority additions](https://github.com/bibsys/DSpace/wiki/Authority-additions#authority-additions)
-
-### C. [Scripts](https://github.com/bibsys/DSpace/wiki/Scripts#scripts)
+1. [UCLouvain's contribution structure](https://github.com/bibsys/DSpace/wiki/UCLouvain's-contribution-structure)
+2. [Authority additions](https://github.com/bibsys/DSpace/wiki/Authority-additions#authority-additions)
+3. [Scripts](https://github.com/bibsys/DSpace/wiki/Scripts#scripts)
