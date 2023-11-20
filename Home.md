@@ -1,3 +1,4 @@
+[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3116/)
 # DSpace@UCLouvain
 
 Here you'll find some informations about the additions made to DSpace 7 by the Uclouvain:
