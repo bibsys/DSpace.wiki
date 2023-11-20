@@ -15,3 +15,10 @@ Here you'll find some informations about the additions made to DSpace 7 by the U
 # Setup DSpace database with sample data
 ./script/setup.py
 ```
+
+## Requirements
+
+
+#### Python
+* At least python version `3.11`
+* `requests` package
