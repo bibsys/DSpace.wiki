@@ -16,6 +16,8 @@ Here you'll find some informations about the additions made to DSpace 7 by the U
 # Setup DSpace database with sample data
 ./script/setup.py
 ```
+Once the script is succeded, you could connect to the HAL browser interface using `http://localhost:8080`. User credentials are :
+- (admin) login=`admin@dspace.com`, password=`admin`
 
 ## Requirements
 
