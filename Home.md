@@ -9,19 +9,20 @@ Here you'll find some informations about the additions made to DSpace 7 by the U
 
 ## How to start
 ```bash
-# Build image
-...
-# Deploy image
-...
+# Build image, tag it and deploy docker stack
+cd [DSPACE_DIR]
+docker build -f DockerFile .
+docker image [created_image_id] tag test/dspace-cris
+docker compose -f docker-compose-back.yml up -d
 # Setup DSpace database with sample data
 ./script/setup.py
 ```
 Once the script is succeded, you could connect to the HAL browser interface using `http://localhost:8080`. User credentials are :
-- (admin) login=`admin@dspace.com`, password=`admin`
+| role | login | password |
+| :--- | ----- | -------- |
+| admin | admin@dspace.com | admin |
 
 ## Requirements
-
-
-#### Python
-* At least python version `3.11`
-* `requests` package
+* `jq` shell command
+* python `>=3.11`
+  - `requests` package
