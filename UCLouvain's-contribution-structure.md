@@ -74,7 +74,7 @@ Our will was to add a new "module_folder" to add code for our customizations mad
 ### 4 steps to add a new module:
 
 1. #### Create your module 
-    To create a new module with maven, we can type in the following command: **_"maven mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DgroupId={groupId} -DartifactId={artifactId}"_**, where **{groupID}** and **{artifactId}** sould be set to fit your module specs.
+    To create a new module with maven, we can type in the following command: **_"mvn archetype:generate -DarchetypeArtifactId=maven-archetype-quickstart -DgroupId={groupId} -DartifactId={artifactId}"_**, where **{groupID}** and **{artifactId}** sould be set to fit your module specs.
     > Once your module is created don't forget to add the required dependencies.
 
 2. #### Add it to the global "pom.xml" configuration file 
