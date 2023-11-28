@@ -15,7 +15,7 @@ docker build -f Dockerfile .
 docker image tag [created_image_id] test/dspace-cris
 docker compose -f docker-compose-back.yml up -d
 # Setup DSpace database with sample data
-./script/setup.py
+./script/setup.sh
 ```
 Once the script is succeded, you could connect to the HAL browser interface using `http://localhost:8080`. User credentials are :
 | role | login | password |
