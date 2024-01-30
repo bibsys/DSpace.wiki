@@ -25,5 +25,3 @@ Once the script is succeded, you could connect to the HAL browser interface usin
 
 ## Requirements
 * `jq` shell command
-* python `>=3.11`
-  - `requests` package
