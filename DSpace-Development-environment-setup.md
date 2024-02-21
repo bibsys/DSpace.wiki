@@ -21,8 +21,8 @@
 		       		disableUploadTimeout="true"
 		       		URIEncoding="UTF-8"/>
 
-4. Configure the command lines argument for the JVM, add: `-Dfile.encoding="UTF-8"`, `-Ddspace.dir="[PATH_TO_DSPACE_INSTALLER]"` & `-Xmx512M -Xms64M`.
-5. If you want, setup your IDE to manage the Tomcat server.
+4. Configure the command lines argument for the JVM, add: `-Dfile.encoding="UTF-8"`, `-Ddspace.dir="[ABSOLUTE_PATH_TO_DSPACE_INSTALLER]"` & `-Xmx512M -Xms64M`.
+5. (*Optional*) If you want, setup your IDE to manage the Tomcat server.
 6. Clear your java packages by running `mvn clean` (in DSpace root folder), then run `mvn package` to create the build folder.
 7. Run `sudo ant init_installation update_configs update_code update_webapps` in '[DSPACE]/dspace/target/dspace-installer'
 8. Start/Restart Tomcat and browse to 'http://localhost:8080/server' where you should see the HALL browser of Dspace.
