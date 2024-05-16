@@ -12,9 +12,16 @@ Here you'll find some information about the additions made to DSpace 7 by the Uc
 ```bash
 # Build image, tag it and deploy docker stack
 cd [DSPACE_DIR]
-docker build -f Dockerfile .
-docker image tag [created_image_id] test/dspace-cris
+
+# Build and tag image
+docker build --tag test/dspace-cris -f Dockerfile .
+
+# If we need to force to build without the cache:
+# docker build --tag test/dspace-cris -f Dockerfile --no-cache .
+
+# Run the stack
 docker compose -f docker-compose-back.yml up -d
+
 # Setup DSpace database with sample data
 ./scripts/setup/setup.sh
 ```
