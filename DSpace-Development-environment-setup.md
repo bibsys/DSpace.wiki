@@ -19,6 +19,7 @@
 		       		redirectPort="8443"
 		       		maxParameterCount="1000"
 		       		disableUploadTimeout="true"
+                                relaxedQueryChars="[,]
 		       		URIEncoding="UTF-8"/>
 
 4. Configure the command lines argument for the JVM, add: `-Dfile.encoding="UTF-8"`, `-Ddspace.dir="[ABSOLUTE_PATH_TO_DSPACE_INSTALLER]"` & `-Xmx512M -Xms64M`.
