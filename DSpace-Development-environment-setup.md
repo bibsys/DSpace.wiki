@@ -22,7 +22,8 @@
                                 relaxedQueryChars="[,]
 		       		URIEncoding="UTF-8"/>
 
-4. Configure the command lines argument for the JVM, add: `-Dfile.encoding="UTF-8"`, `-Ddspace.dir="[ABSOLUTE_PATH_TO_DSPACE_INSTALLER]"` & `-Xmx512M -Xms64M`.
+4. Configure the command lines argument for the JVM, add: `-Dfile.encoding="UTF-8"`, `-Ddspace.dir="[ABSOLUTE_PATH_TO_DSPACE_INSTALLER]"` & `-Xmx512M -Xms64M`. (in catalina.sh)
+5. (*Optional*) You can change application log level adding a JVM argument: `-Dlog_level=[ERROR|WARN|INFO|DEBUG]`. (in catalina.sh)
 5. (*Optional*) If you want, setup your IDE to manage the Tomcat server.
 6. Clear your java packages by running `mvn clean` (in DSpace root folder), then run `mvn package` to create the build folder.
 7. Run `sudo ant init_installation` in '[DSPACE]/dspace/target/dspace-installer'
