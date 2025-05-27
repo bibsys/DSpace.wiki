@@ -9,6 +9,7 @@
 * Add Copyright policy page into the footer (bibsys/DSpace#193)
 * Better management of single submission into "MasterThesis" collection (with exceptions)
 * Release some restrictions on required fields on "Cataretro" form (abstract, subject & degree)
+* Improve `new deposit` button beahvior (only one workspace by student, with possible exceptions) (bibsys/DSpace#176)
 
 ## What to do:
 * Run new ANT step during image build process: Update the `Dockerfile` to include new `copy_assets` step. Check `https://github.com/bibsys/DSpace/pull/183/commits/b694840e76bfa409d2e67cc9cf3518d7798f284d#diff-dd2c0eb6ea5cfc6c4bd4eac30934e2d5746747af48fef6da689e85b752f39557`
