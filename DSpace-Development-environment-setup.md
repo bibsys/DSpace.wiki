@@ -1,7 +1,8 @@
 # DSpace Development environment setup
 
-### Quick steps: How to install local dev env
+## Quick steps: How to install local dev env
 
+### TOMCAT Version (DSpace v7.x)
 1. Install & configure [Tomcat 9](https://tomcat.apache.org/download-90.cgi) (**MUST BE TOMCAT 9 AND NOT OTHER**) and start it on the 8080 port. The goal is to see the Tomcat default web page when browsing to 'http://localhost:8080'
 2. Next configure Tomcat to use the _'dspace-installer'_ folder as the main root webapp. To do that, add a new file in `'[TOMCAT]/conf/Catalina/localhost'` called _'server.xml'_ with the following content: 
 
@@ -28,3 +29,13 @@
 6. Clear your java packages by running `mvn clean` (in DSpace root folder), then run `mvn package` to create the build folder.
 7. Run `sudo ant init_installation` in '[DSPACE]/dspace/target/dspace-installer'
 8. Start/Restart Tomcat and browse to 'http://localhost:8080/server' where you should see the HALL browser of Dspace.
+
+### Java version (since DSpace v8.x)
+
+1. Edit you `local.cfg` to set `dspace.dir` parameter
+2. Run commands
+```
+mvn clean package
+export DSPACE_LOCAL_DIR=/path_to_dspace.dir
+java -jar "${DSPACE_LOCAL_DIR}/webapps/server-boot.jar" --dspace.dir="${DSPACE_LOCAL_DIR}"
+```
