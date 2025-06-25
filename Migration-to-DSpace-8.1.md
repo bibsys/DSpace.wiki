@@ -2,6 +2,7 @@
 
 * set the `dspace.server.ssr.url` into `dspace.cfg`
 * Update Tomcat to version 10
+* Database migration
 
 ## Frontend
 
