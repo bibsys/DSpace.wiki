@@ -41,4 +41,4 @@
 
 ## CRON
 
-Réactiver le cron tab ''
+Réactiver le cron tab comme indiqué dans l'issue: https://github.com/bibsys/DSpace/issues/211
