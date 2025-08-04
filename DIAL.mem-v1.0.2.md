@@ -5,3 +5,6 @@
 * Fixes exportation feature for workflow item (bibsys/DSpace#180)
 * Fixes JWT short lived token secret to solve HTTP-104-Unauthorized random error when downloading a bitstream. Now each backend containers share the same secret (no longer randomly generated)
 * Fix Cataretro french form (removes required abstract, keywords)
+* Removes thumbnail (always empty) from detail & technical page
+* Removes duplicate field from export (fedora.pid)
+* Allows admin to "unassign" a workflow thesis
