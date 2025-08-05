@@ -38,7 +38,9 @@
   },
   ```
 * set `rest.ssrBaseUrl` setting in `config.*.yml`
+* set `ui.removeAccessURL` to `https://proxy.bib.ucl.ac.be/proxy-bib?url=[BASE_URL]` replace BASE_URL by correct url
 
 ## CRON
 
-Réactiver le cron tab comme indiqué dans l'issue: https://github.com/bibsys/DSpace/issues/211
+* Enable cron task as mentioned in `https://github.com/bibsys/DSpace/issues/211`
+* Enable OAI indexing using cron command : `dspace oai import`
