@@ -2,11 +2,12 @@
 
 ### Versions
 * Update Tomcat to version 10
-* Java 17
-* Maven 3.8+
-* Ant 1.10.X
-* PostgresSQL 12.x, 13.x, 14.x, 15.x, 16.x ou 17.x
-* Solr 8.X
+* Updates `Dspace-dependencies`
+```
+ARG DSPACE_VERSION=dspace-8_x
+ARG DOCKER_REGISTRY=docker.io
+FROM ${DOCKER_REGISTRY}/dspace/dspace-dependencies:${DSPACE_VERSION} AS build
+```
 
 ### Config
 
