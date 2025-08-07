@@ -12,8 +12,7 @@
 
 * set the `dspace.server.ssr.url` into `dspace.cfg`
 * Database migration
-* Changer 'permission.json' + setup.sh comme la classe 'CollectionPermissionManagement.java' a été modifiée.
-* Vérifier que l'on pointe bien vers la bonne branche.
+* Changes 'permission.json' + setup.sh as class 'CollectionPermissionManagement.java' has been updated
 
 ## Frontend
 
