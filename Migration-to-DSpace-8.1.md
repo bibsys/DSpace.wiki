@@ -13,7 +13,7 @@ FROM ${DOCKER_REGISTRY}/dspace/dspace-dependencies:${DSPACE_VERSION} AS build
 
 * set the `dspace.server.ssr.url` into `dspace.cfg`
 * Database migration
-* Changes 'permission.json' + setup.sh as class 'CollectionPermissionManagement.java' has been updated
+* Changes `permission.json` + `setup.sh` as class `CollectionPermissionManagement.java` has been updated
 
 ## Frontend
 
