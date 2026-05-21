@@ -4,6 +4,7 @@
 * Fix **not applicable** metadata in edit-mode: Lorsqu'on édite une publication archivée et que le terme "n/a" avait été utilisé lors de l'encodage, le champ était vide. Il fallait donc ré-encoder la valeur "n/a" mais cela générait une nouvelle erreur. Le terme "n/a" est ses dérivés sont maintenant gardé en tant que métadonnées (ils ne sont plus supprimé). Ils ne sont jamais exposés (portail, OAI-PMH, Citation)
 * Fix **Bibliography export button**: Les "delegators" peuvent maintenant utiliser le bouton "export bibliography" sur la page de n'importe quel auteur.
 * Fix **submission form**: Ajout de plus de souplesse pour l'encodage des ISBN pour un book-part
+* Fix **anonymous requestCopy response**: Il est maintenant nécessaire d'être authentifié pour valider une demande de request copy. Cela empêche les demandes de mise en OA de la part de "anonymous" 
 
 
 ## DIAL.pr v1.0.1
