@@ -1,8 +1,8 @@
 ## DIAL.pr v1.0.2
 * Fix **Mes dépôts**: La pages "mes dépôts" ne listait pas toute les publications après la première connexion (et le link entre la personne est son profil). 
 * Fix **FNRS** citations: La citation FNRS des "communication publiées dans un serial" ne donnait aucune indication du serial.
-* Fix *not applicable* metadata in edit-mode: Lorsqu'on édite une publication archivée et que le terme "n/a" avait été utilisé lors de l'encodage, le champ était vide. Il fallait donc ré-encoder la valeur "n/a" mais cela générait une nouvelle erreur. Le terme "n/a" est ses dérivés sont maintenant gardé en tant que métadonnées (ils ne sont plus supprimé). Ils ne sont jamais exposés (portail, OAI-PMH, Citation)
-* Fix *Bibliography export button**: Les "delegators" peuvent maintenant utiliser le bouton "export bibliography" sur la page de n'importe quel auteur.
+* Fix **not applicable** metadata in edit-mode: Lorsqu'on édite une publication archivée et que le terme "n/a" avait été utilisé lors de l'encodage, le champ était vide. Il fallait donc ré-encoder la valeur "n/a" mais cela générait une nouvelle erreur. Le terme "n/a" est ses dérivés sont maintenant gardé en tant que métadonnées (ils ne sont plus supprimé). Ils ne sont jamais exposés (portail, OAI-PMH, Citation)
+* Fix **Bibliography export button**: Les "delegators" peuvent maintenant utiliser le bouton "export bibliography" sur la page de n'importe quel auteur.
 * Fix **submission form**: Ajout de plus de souplesse pour l'encodage des ISBN pour un book-part
 
 
